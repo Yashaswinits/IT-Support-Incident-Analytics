@@ -21,3 +21,7 @@ This project analyzes 300 IT support incidents using Excel and MySQL.
 - Excel workbook — data and dashboard
 - SQL script — analysis queries
 - Screenshots — dashboard previews
+
+![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
